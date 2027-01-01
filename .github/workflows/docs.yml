@@ -21,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$REVISION"
-          for doc in README.md README.ru.md ROADMAP.md HANDOFF.md; do
+          for doc in README.md ROADMAP.md HANDOFF.md; do
             test -s "$doc" && test ! -L "$doc" || exit 1
           done
           for mode in light dark; do
@@ -31,9 +31,8 @@ jobs:
           done
           grep -Fq 'Designed for AI. Verified by mathematics.' README.md
           grep -Fq 'Quod Erat Demonstrandum.' README.md
-          grep -Fq 'Designed for AI. Verified by mathematics.' README.ru.md
-          grep -Fq 'Quod Erat Demonstrandum.' README.ru.md
-          for file in README.md README.ru.md; do
+          test ! -e README.ru.md
+          for file in README.md; do
             while IFS= read -r link; do
               case "$link" in https://*|'#'*) continue ;; esac
               test -f "$(dirname "$file")/${link%%#*}" || { echo "Broken link in $file: $link"; exit 1; }
