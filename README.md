@@ -9,7 +9,7 @@
 
 Design only. No properties of this library have been proved yet. Full compiler correctness remains open.
 
-[Русский](README.ru.md) · [Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md)
+[Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md)
 
 An independent UDP codec for IPv4 and IPv6. The initial API will validate one complete datagram, expose the ports and payload, and encode a reply from an explicit IP context.
 
