@@ -1,4 +1,4 @@
-# rattler-udp handoff
+# UDP handoff
 
 **Starting point** — planning only. Target 0.1.0 is provisional until version and artifact history have been checked.
 

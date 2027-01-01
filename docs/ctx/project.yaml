@@ -1,7 +1,7 @@
 schema_version: 1
-namespace: rattler-udp
+namespace: udp
 source:
-  project: glebvmx/rattler-udp
+  project: glebvmx/udp
   path: docs/ctx/project.yaml
 milestones:
   - id: CTX
@@ -10,12 +10,12 @@ milestones:
     goal: Keep the CTX board linked to this repository and its versioned plan.
 tasks:
   - id: CTX-01
-    title: Verify the rattler-udp board
+    title: Verify the UDP board
     description: Check the repository identity, imported plan and independent review.
     acceptance:
-      - The board points to glebvmx/rattler-udp (GitHub ID 1519870005) and the merged revision of this plan.
+      - The board points to glebvmx/udp (GitHub ID 1519870005) and the merged revision of this plan.
       - Both profiles report the same board and the review decision matches the submitted commit.
     priority: 1
     milestone: CTX
     depends_on: []
-    repositories: [glebvmx/rattler-udp]
+    repositories: [glebvmx/udp]
