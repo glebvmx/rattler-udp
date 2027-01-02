@@ -5,7 +5,7 @@
 
 # UDP datagrams for IPv4 and IPv6
 
-[Qedran](https://github.com/glebvmx/rattler) · **Designed for AI. Verified by mathematics.**
+[Qedran](https://github.com/glebvmx/qedran) · **Designed for AI. Verified by mathematics.**
 
 Design only. No properties of this library have been proved yet. Full compiler correctness remains open.
 
@@ -15,4 +15,4 @@ An independent UDP codec for IPv4 and IPv6. The initial API will validate one co
 
 **Planning stage.** This repository contains design and acceptance criteria. No executable, verified library or release is available yet.
 
-Share address types and checksum arithmetic with [IP Prefix](https://github.com/glebvmx/rattler-ip). This project has its own test and release cycle. [Qedran NOS](https://github.com/glebvmx/rattler-nos) 0.2.0 will forward UDP as IP transit traffic without a local UDP socket.
+Share address types and checksum arithmetic with [IP Prefix](https://github.com/glebvmx/ip-prefix). This project has its own test and release cycle. [Qedran NOS](https://github.com/glebvmx/qedran-nos) 0.2.0 will forward UDP as IP transit traffic without a local UDP socket.
